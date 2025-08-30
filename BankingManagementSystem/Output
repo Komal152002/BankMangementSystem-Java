@@ -1,0 +1,91 @@
+*** WELCOME TO BANKING SYSTEM ***
+
+1. Register
+2. Login
+3. Exit
+Enter your choice: 
+1
+Full Name: Komal Kokane
+Email: komalkokane2002@gmail.com
+Password: 12345678
+Registration Successfull!
+*** WELCOME TO BANKING SYSTEM ***
+
+1. Register
+2. Login
+3. Exit
+Enter your choice: 
+2
+Email: komalkokane2002@gmail.com
+Password: 12345678
+
+User Logged In!
+
+1. Open a new Bank Account
+2. Exit
+1
+Enter Full Name: Komal Kokane
+Enter Initial Amount: 50000
+Enter Security Pin: 1525
+Account Created Successfully
+Your Account Number is: 10000100
+
+1. Debit Money
+2. Credit Money
+3. Transfer Money
+4. Check Balance
+5. Log Out
+Enter your choice: 
+4
+Enter Security Pin: 1525
+Balance: 50000.0
+
+1. Debit Money
+2. Credit Money
+3. Transfer Money
+4. Check Balance
+5. Log Out
+Enter your choice: 
+1
+Enter Amount: 10000
+Enter Security Pin: 1525
+Rs.10000.0 debited Successfully
+
+1. Debit Money
+2. Credit Money
+3. Transfer Money
+4. Check Balance
+5. Log Out
+Enter your choice: 
+4
+Enter Security Pin: 1525
+Balance: 40000.0
+
+1. Debit Money
+2. Credit Money
+3. Transfer Money
+4. Check Balance
+5. Log Out
+Enter your choice: 
+3
+Enter Receiver Account Number: 123
+Enter Amount: 10
+Enter Security Pin: 1525
+Transaction Failed
+
+1. Debit Money
+2. Credit Money
+3. Transfer Money
+4. Check Balance
+5. Log Out
+Enter your choice: 
+4
+Enter Security Pin: 1525
+Balance: 40000.0
+
+1. Debit Money
+2. Credit Money
+3. Transfer Money
+4. Check Balance
+5. Log Out
+Enter your choice: 
